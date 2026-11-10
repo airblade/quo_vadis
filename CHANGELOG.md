@@ -3,6 +3,8 @@
 
 ## HEAD
 
+* Fix git refs in README to point to main.
+
 
 ## 2.4.0 (13 May 2026)
 
